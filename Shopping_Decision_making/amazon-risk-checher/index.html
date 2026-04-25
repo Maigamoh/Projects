@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon product Risk Checker</title>
+
+    <!-- tailwind css--->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="bg-white p-6 rounded-xl shadow-lg w-full max-w-md">
+        <h1 class="text-2xl font-bold text-center mb-4">Amazon Product Risk Checker</h1>
+        <p class="text-sm text-gray-600 text-center mb-6">Paste an Amazon product URL to check if it's safe or risky.
+        </p>
+        <input id="productUrl" type="text" placeholder="Paste Amazon product URL..."
+            class="w-full border rounded-lg px-4 py-2 mb-4 focus:outline-none focus:ring" />
+
+        <button id="checkBtn" class="w-full bg-black text-white py-2 rounded-lg hover:bg-gray-800">
+            Check risk
+        </button>
+
+        <div id="result" class="mt-6 hidden"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
